@@ -2,7 +2,7 @@ Hello, my name is Christopher John, I am the [eLearning Team Leader](http://www.
 
 ## Project description
 
-Create and disseminate a lightweight, easy to use polling tool that allows teaching staff to gather asynchronous feedback within Learning Central for a variety of purposes, including gauging student opinion, gathering feedback, facilitating voting and stimulating thought and debate.
+Create and disseminate a lightweight, easy to use polling tool that allows teaching staff to gather asynchronous feedback within the Learning Central Virtual Learning Environment (Blackboard) for a variety of purposes, including gauging student opinion, gathering feedback, facilitating voting and stimulating thought and debate.
 
 ## Approach
 
