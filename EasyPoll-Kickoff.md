@@ -1,7 +1,6 @@
 Hello, my name is Christopher John, I am the eLearning Team Leader in the School of Social Sciences.  This wiki entry kicks off a small project funded by the Centre for Education Innovation named EasyPoll an Asynchronous Polling Tool for Learning Central (Blackboard).
 
-## P
-## roject description
+## Project description
 Create and disseminate a lightweight, easy to use polling tool that allows teaching staff to gather asynchronous feedback within Learning Central for a variety of purposes, including gauging student opinion, gathering feedback, facilitating voting and stimulating thought and debate.
 
 Whilst the project will develop a working polling tool the objective is not to, at this stage, develop a Blackboard extension but instead prove there is a need for this functionality in Learning Central.  The project will however, if time and priorities allow, research Learning Tools Interoperability to support such a product.
