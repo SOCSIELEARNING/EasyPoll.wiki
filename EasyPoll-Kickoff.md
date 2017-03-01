@@ -12,7 +12,7 @@ Given the limited resources and the need for stakeholder feedback we will be dev
 
 If you explore the [projects tab](https://github.com/SOCSIELEARNING/EasyPoll/projects) you will see the project’s [Prioritised Requirements List](https://github.com/SOCSIELEARNING/EasyPoll/projects/1) (PRL).  At the time of writing we have begun [sprint 1](https://github.com/SOCSIELEARNING/EasyPoll/projects/2) and the individual development tasks derived from the PRL, composed as [user stories](https://www.mountaingoatsoftware.com/agile/user-stories), reflect the overall project principle of doing enough work as possible to get the product out there for stakeholder feedback.
 
-As a starting point we have forked another open-source GitHub repository that already includes much of the underlying development work required for the tool, this will reduce overall development time and, with approval from the CEI, the intention is to make the source code for the completed tool also open-source.
+As a starting point we have forked another open-source GitHub repository that already includes much of the underlying development work, this will reduce overall development time and, with approval from the CEI, the intention is to make the source code for the completed tool also open-source.
 
 ## Get involved
 
