@@ -1,3 +1,5 @@
+#EasyPoll Kickoff
+
 Hello, my name is Christopher John, I am the [eLearning Team Leader](http://www.cardiff.ac.uk/people/view/john,-chris) in the [School of Social Sciences](http://www.cardiff.ac.uk/social-sciences/) and along with my colleague [Geraint Evans](http://www.cardiff.ac.uk/people/view/evans,-geraint) this wiki entry kicks off a small project funded by the [Centre for Education Innovation](http://www.cardiff.ac.uk/innovation/learning-teaching) named EasyPoll, an Asynchronous Polling Tool for Learning Central (Blackboard).
 
 ## Project description
