@@ -19,6 +19,7 @@ Early in the sprint we made the decision to de-scope all user stories for epic C
 > As an end user or poll creator, I want to see poll results displayed as the total % of responses for each possible answer in a bar chart, so I can quickly compare the cumulative value of responses across all available answers.  PRL ID=A
 ### De-scoped stories
 > As a poll creator, I want to be able to enter a title and description for my poll so that I can provide context for the poll objective.  PRL ID=C
+
 > As a poll creator, I want to be able to choose from any available poll options using a drop-down menu so that I can configure the poll easily. PRL ID=C
 ## Follow-on actions
 Follow-on actions include demonstrating to the tool to the Cardiff University Learning Technology community and identifying a number of early adopters to begin testing and feedback to influence sprint 2.
