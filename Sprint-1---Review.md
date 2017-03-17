@@ -4,10 +4,14 @@ The objective of the first sprint was to get the core functionality in place so 
 The tool, by the end of the first sprint, will be a basic, working version of the polling tool that can be deployed in Learning Central and shared with the Learning Technology community for the purposes of testing and feedback. This will allow the full process of question creation, student input, results storage and results display, albeit with limited flexibility and little additional functionality. 
 ## Sprint backlog
 The sprint backlog consisted of [user stories](https://github.com/SOCSIELEARNING/EasyPoll/projects/2) for 4 [PRL](https://github.com/SOCSIELEARNING/EasyPoll/projects/1) epics:
-**E**: Users can respond to a 5-star rating poll
-**C**: Poll creators can select poll options from a list and input text into given fields rather than edit code.  Title, Description, Properties
-**I**: Store the answer to the question client-side, Store whether the question has been answered client-side, Store the number of responses to each answer server-side
-**A**: Results by number, Results by percentage, Results by graph
+> **E**: Users can respond to a 5-star rating poll
+
+> **C**: Poll creators can select poll options from a list and input text into given fields rather than edit code.  Title, Description, Properties
+
+> **I**: Store the answer to the question client-side, Store whether the question has been answered client-side, Store the number of responses to each answer server-side
+
+> **A**: Results by number, Results by percentage, Results by graph
+
 ## Sprint progress
 Early in the sprint we made the decision to de-scope all user stories for epic C as the functionality for entering a title and description is already available inside the learning environment, when removing the need for a title and description this removed the need for a form altogether in the current sprint.  The additional time allowed us to begin developing the underlying code to support poll customisation inherent to epics F and G.
 ### Completed user stories
