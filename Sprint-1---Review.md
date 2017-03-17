@@ -12,12 +12,18 @@ The sprint backlog consisted of [user stories](https://github.com/SOCSIELEARNING
 Early in the sprint we made the decision to de-scope all user stories for epic C as the functionality for entering a title and description is already available inside the learning environment, when removing the need for a title and description this removed the need for a form altogether in the current sprint.  The additional time allowed us to begin developing the underlying code to support poll customisation inherent to epics F and G.
 ### Completed user stories
 > As an end user, I want to be able to give a rating of 1-5 stars for a Learning Central content item so that I can indicate value for the content item, to other people, inline with the context of the poll. PRL ID=E
+
 > As an end-user, I want to see my response from any previous attempt so that I can reflect on the response I have previously given.  PRL ID=I
+
 > As a poll creator, I want the response for every attempt of a poll to be stored server-side and used in all poll result calculations so I can see the overall poll response. PRL ID=I
+
 > As an end user or poll creator, I want to see poll results displayed as the total % of responses for each possible answer, so I can quickly compare the cumulative value of responses across all available answers. PRL ID=A
+
 > As an end user or poll creator, I want to see poll results displayed as the total number of responses for each possible answer, so I can quickly see the overall response level and cumulative value of responses across all available answers.  PRL ID=A
+
 > As an end user or poll creator, I want to see poll results displayed as the total % of responses for each possible answer in a bar chart, so I can quickly compare the cumulative value of responses across all available answers.  PRL ID=A
 ### De-scoped stories
+
 > As a poll creator, I want to be able to enter a title and description for my poll so that I can provide context for the poll objective.  PRL ID=C
 
 > As a poll creator, I want to be able to choose from any available poll options using a drop-down menu so that I can configure the poll easily. PRL ID=C
